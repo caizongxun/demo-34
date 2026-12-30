@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="birch-kraft">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checklist & Booking — Alder & North Moving</title>
+  <meta name="description" content="Alder & North Moving Co. — Multi-page white-glove residential and interstate moving HTML template.">
+  <script>(function(){try{var t=localStorage.getItem("an_theme_v1");if(t==="birch-kraft"||t==="harbor-mist"||t==="timber-night"){document.documentElement.setAttribute("data-theme",t);}}catch(e){}})();</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a href="#main-content" class="an-skip-link">Skip to main content</a>
+  <header class="an-header">
+    <div class="an-container">
+      <div class="an-header-rail">
+        <a href="index.html" class="an-brand"><span class="an-brand-badge" aria-hidden="true"></span>Alder &amp; North</a>
+
+        <nav class="an-nav" aria-label="Primary navigation">
+          <a href="index.html" class="an-nav-link">Overview</a>
+          <a href="calculator.html" class="an-nav-link">Plans & Calculator</a>
+          <a href="book.html" class="an-nav-link is-active" aria-current="page">Checklist & Booking</a>
+        </nav>
+
+        <div class="an-header-right">
+          <div class="an-theme-group" role="group" aria-label="Color theme">
+            <button type="button" class="an-theme-btn" data-theme-choice="birch-kraft" aria-pressed="true">
+              <span class="an-swatch an-swatch-birch" aria-hidden="true"></span>Birch
+            </button>
+            <button type="button" class="an-theme-btn" data-theme-choice="harbor-mist" aria-pressed="false">
+              <span class="an-swatch an-swatch-harbor" aria-hidden="true"></span>Harbor
+            </button>
+            <button type="button" class="an-theme-btn" data-theme-choice="timber-night" aria-pressed="false">
+              <span class="an-swatch an-swatch-timber" aria-hidden="true"></span>Timber
+            </button>
+          </div>
+          <button type="button" id="an-menu-btn" class="an-menu-btn" aria-expanded="false" aria-controls="an-mobile-drawer">Menu</button>
+        </div>
+      </div>
+
+      <div id="an-mobile-drawer" class="an-mobile-drawer">
+        <nav class="an-mobile-links" aria-label="Mobile navigation">
+          <a href="index.html" class="an-nav-link">Overview</a>
+          <a href="calculator.html" class="an-nav-link">Plans & Calculator</a>
+          <a href="book.html" class="an-nav-link is-active" aria-current="page">Checklist & Booking</a>
+        </nav>
+        <div class="an-mobile-themes" role="group" aria-label="Mobile color theme">
+          <button type="button" class="an-theme-btn" data-theme-choice="birch-kraft" aria-pressed="true">
+            <span class="an-swatch an-swatch-birch" aria-hidden="true"></span>Birch
+          </button>
+          <button type="button" class="an-theme-btn" data-theme-choice="harbor-mist" aria-pressed="false">
+            <span class="an-swatch an-swatch-harbor" aria-hidden="true"></span>Harbor
+          </button>
+          <button type="button" class="an-theme-btn" data-theme-choice="timber-night" aria-pressed="false">
+            <span class="an-swatch an-swatch-timber" aria-hidden="true"></span>Timber
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main id="main-content">
+    <section class="an-page-head">
+      <div class="an-container">
+        <p class="an-eyebrow">Move-Day Readiness &amp; Crew Dispatch</p>
+        <h1 class="an-page-title">Pre-Move Checklist &amp; Reservation</h1>
+        <p class="an-page-sub">Track your move-day readiness items and lock in your dedicated truck and arrival window.</p>
+      </div>
+    </section>
+
+    <section class="an-section">
+      <div class="an-container an-book-layout">
+        <aside class="an-panel">
+          <p class="an-eyebrow" style="margin-bottom:4px;">Interactive Move-Day Prep</p>
+          <h2 class="an-card-title">Crew Readiness Checklist</h2>
+          <p id="an-prep-progress-text" class="an-card-text" style="margin-top:6px;">0 / 5 Ready for Crew Arrival</p>
+          <div class="an-progress-bar" aria-hidden="true">
+            <div id="an-prep-progress-fill" class="an-progress-fill"></div>
+          </div>
+
+          <div class="an-checklist">
+            <button type="button" class="an-check-btn" data-prep-check="1" aria-pressed="false">
+              <span class="an-check-box" aria-hidden="true"></span>
+              <span>Reserve building freight elevator &amp; loading zone permit</span>
+            </button>
+            <button type="button" class="an-check-btn" data-prep-check="2" aria-pressed="false">
+              <span class="an-check-box" aria-hidden="true"></span>
+              <span>Set aside passports, keys, and first-night essentials bag</span>
+            </button>
+            <button type="button" class="an-check-btn" data-prep-check="3" aria-pressed="false">
+              <span class="an-check-box" aria-hidden="true"></span>
+              <span>Defrost refrigerator &amp; disconnect washer hoses 24 hrs prior</span>
+            </button>
+            <button type="button" class="an-check-btn" data-prep-check="4" aria-pressed="false">
+              <span class="an-check-box" aria-hidden="true"></span>
+              <span>Label fragile artwork or specialty pieces for wood crating</span>
+            </button>
+            <button type="button" class="an-check-btn" data-prep-check="5" aria-pressed="false">
+              <span class="an-check-box" aria-hidden="true"></span>
+              <span>Confirm destination key handoff &amp; clear primary hallway</span>
+            </button>
+          </div>
+        </aside>
+
+        <div class="an-panel">
+          <div id="an-carried-banner" class="an-carried-banner" hidden></div>
+
+          <form id="an-book-form" novalidate>
+            <div class="an-form-grid">
+              <div class="an-field">
+                <label for="an-client-name">Full Name</label>
+                <input type="text" id="an-client-name" class="an-input" placeholder="e.g. Hannah Lind" required>
+              </div>
+              <div class="an-field">
+                <label for="an-client-email">Email Address</label>
+                <input type="email" id="an-client-email" class="an-input" placeholder="mover@example.org" required>
+              </div>
+              <div class="an-field">
+                <label for="an-origin-zip">Origin ZIP / City</label>
+                <input type="text" id="an-origin-zip" class="an-input" placeholder="e.g. 98109 Seattle" required>
+              </div>
+              <div class="an-field">
+                <label for="an-dest-zip">Destination ZIP / City</label>
+                <input type="text" id="an-dest-zip" class="an-input" placeholder="e.g. 97209 Portland" required>
+              </div>
+              <div class="an-field an-field-full">
+                <label for="an-move-date">Target Move Date</label>
+                <input type="date" id="an-move-date" class="an-input" required>
+              </div>
+              <div class="an-field an-field-full">
+                <span class="an-field-label">Preferred Crew Arrival Window</span>
+                <div class="an-slot-row" role="group" aria-label="Crew arrival window">
+                  <button type="button" class="an-pill-btn" data-arrival-slot="08:00 AM First-Light Crew" aria-pressed="true">08:00 AM First-Light</button>
+                  <button type="button" class="an-pill-btn" data-arrival-slot="10:30 AM Mid-Morning" aria-pressed="false">10:30 AM Mid-Morning</button>
+                  <button type="button" class="an-pill-btn" data-arrival-slot="01:30 PM Afternoon" aria-pressed="false">01:30 PM Afternoon</button>
+                </div>
+              </div>
+              <div class="an-field an-field-full">
+                <label for="an-book-notes">Inventory Summary &amp; Building Access Notes</label>
+                <textarea id="an-book-notes" class="an-textarea" placeholder="Add room inventory, elevator code, or parking instructions..."></textarea>
+              </div>
+              <div class="an-field an-field-full">
+                <button type="submit" class="an-btn an-btn-primary an-full-btn">Request Binding Dispatch Hold</button>
+              </div>
+            </div>
+          </form>
+
+          <div id="an-book-status" class="an-status-box" role="status" aria-live="polite" hidden></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="an-footer">
+    <div class="an-container an-footer-inner">
+      <div><strong>Alder &amp; North Moving Co.</strong> &middot; 2140 Westlake Ave N, Seattle, WA &middot; dispatch@aldernorthmoving.example &middot; &copy; 2026</div>
+      <div class="an-footer-links"><a href="index.html">Overview</a><a href="calculator.html">Plans &amp; Calculator</a><a href="book.html">Checklist &amp; Booking</a></div>
+    </div>
+  </footer>
+  <script src="app.js" defer></script>
+</body>
+</html>

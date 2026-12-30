@@ -1,0 +1,64 @@
+/* ==========================================================================
+   ALDER & NORTH MOVING — Design Tokens & 3 Cross-Page Persistent Themes
+   ========================================================================== */
+
+:root,
+[data-theme="birch-kraft"] {
+  --an-bg: #F7F4EE;
+  --an-surface: #FFFFFF;
+  --an-surface-alt: #EDE7DC;
+  --an-ink: #1C2421;
+  --an-ink-muted: #525E59;
+  --an-border: #D9D0C1;
+  --an-border-strong: #A69A87;
+  --an-accent: #B85D32;
+  --an-accent-hover: #964924;
+  --an-accent-soft: #F7E8DF;
+  --an-accent-ink: #FFFFFF;
+  --an-ok: #21664B;
+  --an-ok-bg: #E5F3EC;
+  --an-shadow: 0 12px 30px rgba(28, 36, 33, 0.06);
+
+  --an-font-display: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --an-font-body: 'Source Sans 3', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --an-font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --an-radius-sm: 8px;
+  --an-radius-md: 14px;
+  --an-radius-pill: 999px;
+  --an-container: 1160px;
+}
+
+[data-theme="harbor-mist"] {
+  --an-bg: #F1F5F8;
+  --an-surface: #FFFFFF;
+  --an-surface-alt: #E3ECF1;
+  --an-ink: #16222B;
+  --an-ink-muted: #4D5F6D;
+  --an-border: #CCD9E2;
+  --an-border-strong: #8EA4B5;
+  --an-accent: #1F5F7A;
+  --an-accent-hover: #16485E;
+  --an-accent-soft: #DFEEF5;
+  --an-accent-ink: #FFFFFF;
+  --an-ok: #1F5F7A;
+  --an-ok-bg: #DFEEF5;
+  --an-shadow: 0 12px 30px rgba(22, 34, 43, 0.06);
+}
+
+[data-theme="timber-night"] {
+  --an-bg: #141917;
+  --an-surface: #1D2421;
+  --an-surface-alt: #252E2A;
+  --an-ink: #EFF3F1;
+  --an-ink-muted: #A6B4AE;
+  --an-border: #323E39;
+  --an-border-strong: #53645D;
+  --an-accent: #E3945E;
+  --an-accent-hover: #ECA473;
+  --an-accent-soft: #31241B;
+  --an-accent-ink: #141917;
+  --an-ok: #72D3A4;
+  --an-ok-bg: #193026;
+  --an-shadow: 0 16px 38px rgba(0, 0, 0, 0.36);
+}

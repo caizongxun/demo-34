@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="birch-kraft">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plans & Volume Calculator — Alder & North Moving</title>
+  <meta name="description" content="Alder & North Moving Co. — Multi-page white-glove residential and interstate moving HTML template.">
+  <script>(function(){try{var t=localStorage.getItem("an_theme_v1");if(t==="birch-kraft"||t==="harbor-mist"||t==="timber-night"){document.documentElement.setAttribute("data-theme",t);}}catch(e){}})();</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a href="#main-content" class="an-skip-link">Skip to main content</a>
+  <header class="an-header">
+    <div class="an-container">
+      <div class="an-header-rail">
+        <a href="index.html" class="an-brand"><span class="an-brand-badge" aria-hidden="true"></span>Alder &amp; North</a>
+
+        <nav class="an-nav" aria-label="Primary navigation">
+          <a href="index.html" class="an-nav-link">Overview</a>
+          <a href="calculator.html" class="an-nav-link is-active" aria-current="page">Plans & Calculator</a>
+          <a href="book.html" class="an-nav-link">Checklist & Booking</a>
+        </nav>
+
+        <div class="an-header-right">
+          <div class="an-theme-group" role="group" aria-label="Color theme">
+            <button type="button" class="an-theme-btn" data-theme-choice="birch-kraft" aria-pressed="true">
+              <span class="an-swatch an-swatch-birch" aria-hidden="true"></span>Birch
+            </button>
+            <button type="button" class="an-theme-btn" data-theme-choice="harbor-mist" aria-pressed="false">
+              <span class="an-swatch an-swatch-harbor" aria-hidden="true"></span>Harbor
+            </button>
+            <button type="button" class="an-theme-btn" data-theme-choice="timber-night" aria-pressed="false">
+              <span class="an-swatch an-swatch-timber" aria-hidden="true"></span>Timber
+            </button>
+          </div>
+          <button type="button" id="an-menu-btn" class="an-menu-btn" aria-expanded="false" aria-controls="an-mobile-drawer">Menu</button>
+        </div>
+      </div>
+
+      <div id="an-mobile-drawer" class="an-mobile-drawer">
+        <nav class="an-mobile-links" aria-label="Mobile navigation">
+          <a href="index.html" class="an-nav-link">Overview</a>
+          <a href="calculator.html" class="an-nav-link is-active" aria-current="page">Plans & Calculator</a>
+          <a href="book.html" class="an-nav-link">Checklist & Booking</a>
+        </nav>
+        <div class="an-mobile-themes" role="group" aria-label="Mobile color theme">
+          <button type="button" class="an-theme-btn" data-theme-choice="birch-kraft" aria-pressed="true">
+            <span class="an-swatch an-swatch-birch" aria-hidden="true"></span>Birch
+          </button>
+          <button type="button" class="an-theme-btn" data-theme-choice="harbor-mist" aria-pressed="false">
+            <span class="an-swatch an-swatch-harbor" aria-hidden="true"></span>Harbor
+          </button>
+          <button type="button" class="an-theme-btn" data-theme-choice="timber-night" aria-pressed="false">
+            <span class="an-swatch an-swatch-timber" aria-hidden="true"></span>Timber
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main id="main-content">
+    <section class="an-page-head">
+      <div class="an-container">
+        <p class="an-eyebrow">Moving Plans &amp; Live Volume Tool</p>
+        <h1 class="an-page-title">Transparent Plans &amp; Room Volume Calculator</h1>
+        <p class="an-page-sub">Filter our core relocation packages or dial in your exact room count to calculate truck size, crew allocation, and binding estimate range.</p>
+      </div>
+    </section>
+
+    <section class="an-section">
+      <div class="an-container">
+        <div class="an-filter-row" role="group" aria-label="Filter relocation plans">
+          <button type="button" class="an-pill-btn" data-plan-filter="all" aria-pressed="true">All Plans</button>
+          <button type="button" class="an-pill-btn" data-plan-filter="local" aria-pressed="false">Local Moves</button>
+          <button type="button" class="an-pill-btn" data-plan-filter="interstate" aria-pressed="false">Long-Distance</button>
+          <button type="button" class="an-pill-btn" data-plan-filter="packing" aria-pressed="false">White-Glove Packing</button>
+        </div>
+
+        <div class="an-plan-grid">
+          <article class="an-card an-plan-card" data-plan-cat="local">
+            <div class="an-plan-top">
+              <span class="an-card-kicker">Local Metro &middot; Under 40 mi</span>
+              <span class="an-plan-rate">From $540</span>
+            </div>
+            <h2 class="an-card-title">Same-Day Apartment &amp; Townhome Move</h2>
+            <p class="an-card-text">2 to 3 movers, 20-ft air-ride truck, quilted furniture blankets, door-jamb guards, and full bed disassembly/reassembly.</p>
+          </article>
+
+          <article class="an-card an-plan-card" data-plan-cat="interstate">
+            <div class="an-plan-top">
+              <span class="an-card-kicker">Regional &amp; Interstate</span>
+              <span class="an-plan-rate">From $1,650</span>
+            </div>
+            <h2 class="an-card-title">Dedicated Single-Household Express</h2>
+            <p class="an-card-text">Guaranteed pickup and delivery dates with the same crew chief from origin to destination and real-time GPS link.</p>
+          </article>
+
+          <article class="an-card an-plan-card" data-plan-cat="packing">
+            <div class="an-plan-top">
+              <span class="an-card-kicker">White-Glove Packing</span>
+              <span class="an-plan-rate">From $420</span>
+            </div>
+            <h2 class="an-card-title">Full-Home Packing &amp; Unpacking Crew</h2>
+            <p class="an-card-text">Pre-move day packing team brings eco-crates, dish barrels, wardrobe cartons, and removes all packing debris on delivery.</p>
+          </article>
+
+          <article class="an-card an-plan-card" data-plan-cat="packing">
+            <div class="an-plan-top">
+              <span class="an-card-kicker">Fine Art &amp; Climate Vault</span>
+              <span class="an-plan-rate">From $290</span>
+            </div>
+            <h2 class="an-card-title">Custom Wood Crating &amp; Bridge Storage</h2>
+            <p class="an-card-text">Bespoke pine crates for marble tables, pianos, and gallery pieces with optional 30-day climate-controlled vault storage.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="volume-tool" class="an-section an-section-alt">
+      <div class="an-container">
+        <p class="an-eyebrow">Interactive Volume &amp; Fleet Estimator</p>
+        <h2 class="an-section-title">Room-by-Room Move Estimator</h2>
+        <p class="an-section-sub">Adjust your distance band, room counts, building access, and optional services to compute cubic footage, truck class, and crew size.</p>
+
+        <div class="an-calc-grid">
+          <div class="an-panel">
+            <div class="an-calc-block">
+              <span class="an-field-label">1. Move Distance Band</span>
+              <div class="an-filter-row" role="group" aria-label="Move distance band">
+                <button type="button" class="an-pill-btn" data-dist="local" aria-pressed="true">Local (&lt;40 mi)</button>
+                <button type="button" class="an-pill-btn" data-dist="regional" aria-pressed="false">Regional (40&ndash;250 mi)</button>
+                <button type="button" class="an-pill-btn" data-dist="interstate" aria-pressed="false">Interstate (250&ndash;800 mi)</button>
+                <button type="button" class="an-pill-btn" data-dist="crosscountry" aria-pressed="false">Cross-Country (800+ mi)</button>
+              </div>
+            </div>
+
+            <div class="an-calc-block">
+              <span class="an-field-label">2. Room Inventory Volume</span>
+              <div class="an-stepper-list">
+                <div class="an-stepper-row">
+                  <div class="an-stepper-info">
+                    <span class="an-stepper-name">Bedrooms</span>
+                    <span class="an-stepper-meta">220 cu. ft. avg per room</span>
+                  </div>
+                  <div class="an-stepper-controls">
+                    <button type="button" class="an-step-btn" data-room="bedrooms" data-delta="-1" aria-label="Decrease bedrooms">&minus;</button>
+                    <span id="an-val-bedrooms" class="an-step-val">2</span>
+                    <button type="button" class="an-step-btn" data-room="bedrooms" data-delta="1" aria-label="Increase bedrooms">+</button>
+                  </div>
+                </div>
+
+                <div class="an-stepper-row">
+                  <div class="an-stepper-info">
+                    <span class="an-stepper-name">Living / Lounge Areas</span>
+                    <span class="an-stepper-meta">180 cu. ft. avg per room</span>
+                  </div>
+                  <div class="an-stepper-controls">
+                    <button type="button" class="an-step-btn" data-room="living" data-delta="-1" aria-label="Decrease living areas">&minus;</button>
+                    <span id="an-val-living" class="an-step-val">1</span>
+                    <button type="button" class="an-step-btn" data-room="living" data-delta="1" aria-label="Increase living areas">+</button>
+                  </div>
+                </div>
+
+                <div class="an-stepper-row">
+                  <div class="an-stepper-info">
+                    <span class="an-stepper-name">Dining / Home Office</span>
+                    <span class="an-stepper-meta">120 cu. ft. avg per room</span>
+                  </div>
+                  <div class="an-stepper-controls">
+                    <button type="button" class="an-step-btn" data-room="study" data-delta="-1" aria-label="Decrease office rooms">&minus;</button>
+                    <span id="an-val-study" class="an-step-val">1</span>
+                    <button type="button" class="an-step-btn" data-room="study" data-delta="1" aria-label="Increase office rooms">+</button>
+                  </div>
+                </div>
+
+                <div class="an-stepper-row">
+                  <div class="an-stepper-info">
+                    <span class="an-stepper-name">Kitchen &amp; Pantry</span>
+                    <span class="an-stepper-meta">140 cu. ft. avg</span>
+                  </div>
+                  <div class="an-stepper-controls">
+                    <button type="button" class="an-step-btn" data-room="kitchen" data-delta="-1" aria-label="Decrease kitchens">&minus;</button>
+                    <span id="an-val-kitchen" class="an-step-val">1</span>
+                    <button type="button" class="an-step-btn" data-room="kitchen" data-delta="1" aria-label="Increase kitchens">+</button>
+                  </div>
+                </div>
+
+                <div class="an-stepper-row">
+                  <div class="an-stepper-info">
+                    <span class="an-stepper-name">Specialty Heavy Items (Piano / Art / Safe)</span>
+                    <span class="an-stepper-meta">110 cu. ft. + rigging allowance</span>
+                  </div>
+                  <div class="an-stepper-controls">
+                    <button type="button" class="an-step-btn" data-room="specialty" data-delta="-1" aria-label="Decrease specialty items">&minus;</button>
+                    <span id="an-val-specialty" class="an-step-val">0</span>
+                    <button type="button" class="an-step-btn" data-room="specialty" data-delta="1" aria-label="Increase specialty items">+</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="an-calc-block">
+              <span class="an-field-label">3. Building Access &amp; Optional Add-Ons</span>
+              <div class="an-filter-row" role="group" aria-label="Building access">
+                <button type="button" class="an-pill-btn" data-access="elevator" aria-pressed="true">Ground / Elevator</button>
+                <button type="button" class="an-pill-btn" data-access="stairs" aria-pressed="false">Stairs (2nd&ndash;4th Floor)</button>
+              </div>
+              <div class="an-filter-row" role="group" aria-label="Optional packing and storage">
+                <button type="button" class="an-pill-btn" data-move-addon="packing" aria-pressed="false">Full Packing (+$420)</button>
+                <button type="button" class="an-pill-btn" data-move-addon="crating" aria-pressed="false">Wood Art Crating (+$290)</button>
+                <button type="button" class="an-pill-btn" data-move-addon="storage" aria-pressed="false">30-Day Storage (+$260)</button>
+              </div>
+            </div>
+          </div>
+
+          <aside class="an-panel an-summary-sticky" aria-live="polite">
+            <div class="an-quote-top">
+              <div>
+                <p class="an-eyebrow" style="margin-bottom:4px;">Estimated Binding Quote</p>
+                <h3 class="an-card-title">Move Allocation Plan</h3>
+              </div>
+              <span id="an-quote-price" class="an-quote-price">$880 &ndash; $1,040</span>
+            </div>
+
+            <div class="an-quote-metrics">
+              <div class="an-quote-cell">
+                <span class="an-quote-cell-lbl">Estimated Volume</span>
+                <span id="an-quote-cuft" class="an-quote-cell-val">880 cu. ft. (~6,160 lbs)</span>
+              </div>
+              <div class="an-quote-cell">
+                <span class="an-quote-cell-lbl">Recommended Truck</span>
+                <span id="an-quote-truck" class="an-quote-cell-val">26-ft Air-Ride Truck</span>
+              </div>
+              <div class="an-quote-cell">
+                <span class="an-quote-cell-lbl">Assigned Crew</span>
+                <span id="an-quote-crew" class="an-quote-cell-val">4 Movers</span>
+              </div>
+              <div class="an-quote-cell">
+                <span class="an-quote-cell-lbl">Included Box Kit</span>
+                <span id="an-quote-boxes" class="an-quote-cell-val">55 Eco-Crates</span>
+              </div>
+            </div>
+
+            <button type="button" id="an-carry-move" class="an-btn an-btn-primary an-full-btn">Carry Move Plan to Booking &rarr;</button>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="an-footer">
+    <div class="an-container an-footer-inner">
+      <div><strong>Alder &amp; North Moving Co.</strong> &middot; 2140 Westlake Ave N, Seattle, WA &middot; dispatch@aldernorthmoving.example &middot; &copy; 2026</div>
+      <div class="an-footer-links"><a href="index.html">Overview</a><a href="calculator.html">Plans &amp; Calculator</a><a href="book.html">Checklist &amp; Booking</a></div>
+    </div>
+  </footer>
+  <script src="app.js" defer></script>
+</body>
+</html>
